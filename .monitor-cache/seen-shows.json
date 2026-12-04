@@ -19,10 +19,41 @@
     "dongguan-huanan-mall-wanda|2026-11-22|13:00|IMAX GT厅(激光)-儿童需购票|IMAX2D",
     "dongguan-huanan-mall-wanda|2026-11-22|16:15|IMAX GT厅(激光)-儿童需购票|IMAX2D",
     "dongguan-huanan-mall-wanda|2026-11-22|19:30|IMAX GT厅(激光)-儿童需购票|IMAX2D",
-    "dongguan-huanan-mall-wanda|2026-11-22|22:45|IMAX GT厅(激光)-儿童需购票|IMAX2D"
+    "dongguan-huanan-mall-wanda|2026-11-22|22:45|IMAX GT厅(激光)-儿童需购票|IMAX2D",
+    "dongguan-minying-guomao-cgv|2026-12-16|09:10|1号IMAX厅(儿童需购票)|IMAX2D",
+    "dongguan-minying-guomao-cgv|2026-12-16|12:00|1号IMAX厅(儿童需购票)|IMAX2D",
+    "dongguan-minying-guomao-cgv|2026-12-16|14:50|1号IMAX厅(儿童需购票)|IMAX2D",
+    "dongguan-minying-guomao-cgv|2026-12-16|17:40|1号IMAX厅(儿童需购票)|IMAX2D",
+    "dongguan-minying-guomao-cgv|2026-12-16|20:30|1号IMAX厅(儿童需购票)|IMAX2D",
+    "dongguan-minying-guomao-cgv|2026-12-16|23:20|1号IMAX厅(儿童需购票)|IMAX2D",
+    "dongguan-minying-guomao-cgv|2026-12-17|09:10|1号IMAX厅(儿童需购票)|IMAX2D",
+    "dongguan-minying-guomao-cgv|2026-12-17|12:00|1号IMAX厅(儿童需购票)|IMAX2D",
+    "dongguan-minying-guomao-cgv|2026-12-17|14:50|1号IMAX厅(儿童需购票)|IMAX2D",
+    "dongguan-minying-guomao-cgv|2026-12-17|17:40|1号IMAX厅(儿童需购票)|IMAX2D",
+    "dongguan-minying-guomao-cgv|2026-12-17|20:30|1号IMAX厅(儿童需购票)|IMAX2D",
+    "dongguan-minying-guomao-cgv|2026-12-17|23:20|1号IMAX厅(儿童需购票)|IMAX2D",
+    "dongguan-minying-guomao-cgv|2026-12-18|09:10|1号IMAX厅(儿童需购票)|IMAX2D",
+    "dongguan-minying-guomao-cgv|2026-12-18|12:00|1号IMAX厅(儿童需购票)|IMAX2D",
+    "dongguan-minying-guomao-cgv|2026-12-18|14:50|1号IMAX厅(儿童需购票)|IMAX2D",
+    "dongguan-minying-guomao-cgv|2026-12-18|17:40|1号IMAX厅(儿童需购票)|IMAX2D",
+    "dongguan-minying-guomao-cgv|2026-12-18|20:30|1号IMAX厅(儿童需购票)|IMAX2D",
+    "dongguan-minying-guomao-cgv|2026-12-18|23:20|1号IMAX厅(儿童需购票)|IMAX2D",
+    "dongguan-minying-guomao-cgv|2026-12-19|09:10|1号IMAX厅(儿童需购票)|IMAX2D",
+    "dongguan-minying-guomao-cgv|2026-12-19|12:00|1号IMAX厅(儿童需购票)|IMAX2D",
+    "dongguan-minying-guomao-cgv|2026-12-19|14:50|1号IMAX厅(儿童需购票)|IMAX2D",
+    "dongguan-minying-guomao-cgv|2026-12-19|17:40|1号IMAX厅(儿童需购票)|IMAX2D",
+    "dongguan-minying-guomao-cgv|2026-12-19|20:30|1号IMAX厅(儿童需购票)|IMAX2D",
+    "dongguan-minying-guomao-cgv|2026-12-19|23:20|1号IMAX厅(儿童需购票)|IMAX2D",
+    "dongguan-minying-guomao-cgv|2026-12-20|09:10|1号IMAX厅(儿童需购票)|IMAX2D",
+    "dongguan-minying-guomao-cgv|2026-12-20|12:00|1号IMAX厅(儿童需购票)|IMAX2D",
+    "dongguan-minying-guomao-cgv|2026-12-20|14:50|1号IMAX厅(儿童需购票)|IMAX2D",
+    "dongguan-minying-guomao-cgv|2026-12-20|17:40|1号IMAX厅(儿童需购票)|IMAX2D",
+    "dongguan-minying-guomao-cgv|2026-12-20|20:30|1号IMAX厅(儿童需购票)|IMAX2D",
+    "dongguan-minying-guomao-cgv|2026-12-20|23:20|1号IMAX厅(儿童需购票)|IMAX2D"
   ],
   "roundByMovie": {
-    "奥德赛": 1
+    "奥德赛": 1,
+    "复仇者联盟5": 1
   },
   "blockedUntil": 0
 }
