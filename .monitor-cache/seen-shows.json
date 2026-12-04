@@ -77,11 +77,17 @@
     "dongguan-huanan-mall-wanda|2026-12-18|19:00|招商银行信用卡-IMAX厅(激光)-儿童需购票|IMAX2D",
     "dongguan-huanan-mall-wanda|2026-12-18|21:55|招商银行信用卡-IMAX厅(激光)-儿童需购票|IMAX2D",
     "dongguan-huanan-mall-wanda|2026-12-18|00:50|招商银行信用卡-IMAX厅(激光)-儿童需购票|IMAX2D",
-    "dongguan-huanan-mall-wanda|2026-12-18|03:45|招商银行信用卡-IMAX厅(激光)-儿童需购票|IMAX2D"
+    "dongguan-huanan-mall-wanda|2026-12-18|03:45|招商银行信用卡-IMAX厅(激光)-儿童需购票|IMAX2D",
+    "dongguan-dongcheng-wanda|2026-12-18|10:30|7号IMAX厅-儿童需购票|IMAX2D",
+    "dongguan-dongcheng-wanda|2026-12-18|13:20|7号IMAX厅-儿童需购票|IMAX2D",
+    "dongguan-dongcheng-wanda|2026-12-18|16:10|7号IMAX厅-儿童需购票|IMAX2D",
+    "dongguan-dongcheng-wanda|2026-12-18|19:00|7号IMAX厅-儿童需购票|IMAX2D",
+    "dongguan-dongcheng-wanda|2026-12-18|21:50|7号IMAX厅-儿童需购票|IMAX2D",
+    "dongguan-dongcheng-wanda|2026-12-18|00:40|7号IMAX厅-儿童需购票|IMAX2D"
   ],
   "roundByMovie": {
     "奥德赛": 1,
-    "复仇者联盟5": 4
+    "复仇者联盟5": 5
   },
   "blockedUntil": 0
 }
