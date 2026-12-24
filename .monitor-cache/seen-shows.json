@@ -244,11 +244,17 @@
     "dongguan-dongcheng-wanda|2026-12-26|14:50|7号IMAX厅-儿童需购票|IMAX2D",
     "dongguan-dongcheng-wanda|2026-12-26|17:40|7号IMAX厅-儿童需购票|IMAX2D",
     "dongguan-dongcheng-wanda|2026-12-26|20:30|7号IMAX厅-儿童需购票|IMAX2D",
-    "dongguan-dongcheng-wanda|2026-12-26|23:20|7号IMAX厅-儿童需购票|IMAX2D"
+    "dongguan-dongcheng-wanda|2026-12-26|23:20|7号IMAX厅-儿童需购票|IMAX2D",
+    "dongguan-dongcheng-wanda|2026-12-27|09:10|7号IMAX厅-儿童需购票|IMAX2D",
+    "dongguan-dongcheng-wanda|2026-12-27|12:00|7号IMAX厅-儿童需购票|IMAX2D",
+    "dongguan-dongcheng-wanda|2026-12-27|14:50|7号IMAX厅-儿童需购票|IMAX2D",
+    "dongguan-dongcheng-wanda|2026-12-27|17:40|7号IMAX厅-儿童需购票|IMAX2D",
+    "dongguan-dongcheng-wanda|2026-12-27|20:30|7号IMAX厅-儿童需购票|IMAX2D",
+    "dongguan-dongcheng-wanda|2026-12-27|23:20|7号IMAX厅-儿童需购票|IMAX2D"
   ],
   "roundByMovie": {
     "奥德赛": 1,
-    "复仇者联盟5": 22
+    "复仇者联盟5": 23
   },
   "blockedUntil": 0
 }
